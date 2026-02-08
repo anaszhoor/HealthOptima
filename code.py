@@ -1,5 +1,5 @@
-!pip install qiskit qiskit-nature
-!pip install qiskit-aer
+pip install qiskit qiskit-nature
+pip install qiskit-aer
 
 from qiskit import Aer
 from qiskit.algorithms import VQE
@@ -35,5 +35,5 @@ result = solver.solve(problem)
 
 print("Ground State Energy:", result.total_energies[0])
 
-// Lower energy values indicate stronger molecular stability,
-// which can correlate with better binding affinity.
+# Lower energy values indicate stronger molecular stability,
+# which can correlate with better binding affinity.
